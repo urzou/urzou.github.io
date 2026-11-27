@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Hawke</title>
+  <title>urzou</title>
   
   
   <link href="https://urzou.github.io/atom.xml" rel="self"/>
@@ -10,7 +10,7 @@
   <id>https://urzou.github.io/</id>
   
   <author>
-    <name>hawke</name>
+    <name>urzou</name>
     
   </author>
   
