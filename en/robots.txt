@@ -1,0 +1,22 @@
+#hexo robots.txt
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# 禁止所有AI训练爬虫（关键）
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/

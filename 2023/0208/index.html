@@ -1,0 +1,600 @@
+<!-- 昼夜模式切换 -->
+<script>
+  (function() {
+    function initThemeToggle() {
+      if (document.getElementById('theme-toggle-btn')) return;
+
+      const btn = document.createElement('button');
+      btn.id = 'theme-toggle-btn';
+      btn.title = '切换昼夜模式';
+
+      const isInitiallyDark = document.documentElement.classList.contains('dark-mode');
+      btn.innerHTML = isInitiallyDark ? '☀️' : '🌓';
+
+      document.body.appendChild(btn);
+
+      btn.addEventListener('click', function() {
+        const isDark = document.documentElement.classList.toggle('dark-mode');
+        try {
+          localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+        btn.innerHTML = isDark ? '☀️' : '🌓';
+      });
+    }
+
+    if (document.body) {
+      initThemeToggle();
+    } else {
+      document.addEventListener('DOMContentLoaded', initThemeToggle);
+    }
+  })();
+</script>
+
+
+<!-- 昼夜模式切换 -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+
+<!--darkmode脚本-->
+<script>
+  (function() {
+    try {
+      var savedTheme = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+        document.documentElement.classList.add('dark-mode');
+      }
+    } catch (e) {}
+  })();
+</script>
+<!--darkmode脚本-->
+
+  
+  <title>写在大学最后的时光 | urzou</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  
+  
+  
+  
+  <meta name="description" content="当决定考研的那一刻，我并不知道我为什么一定要考研，内心的我是这样想的：考上了研究生，将来会更有优势。想法非常的单纯，在将近一年的准备的过程中，感觉身心疲惫，简直就是在折磨自己，每天三点一线的模式，大部分时间就是坐在板凳上看书学习，只能靠着听音乐和以后所谓的“美好将来”的幻想来迷惑自己">
+<meta property="og:type" content="article">
+<meta property="og:title" content="写在大学最后的时光">
+<meta property="og:url" content="https://urzou.github.io/2023/0208/index.html">
+<meta property="og:site_name" content="urzou">
+<meta property="og:description" content="当决定考研的那一刻，我并不知道我为什么一定要考研，内心的我是这样想的：考上了研究生，将来会更有优势。想法非常的单纯，在将近一年的准备的过程中，感觉身心疲惫，简直就是在折磨自己，每天三点一线的模式，大部分时间就是坐在板凳上看书学习，只能靠着听音乐和以后所谓的“美好将来”的幻想来迷惑自己">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2023-02-08T08:49:24.000Z">
+<meta property="article:modified_time" content="2026-05-05T10:44:26.488Z">
+<meta property="article:author" content="urzou">
+<meta property="article:tag" content="analysis">
+<meta property="article:tag" content="blog">
+<meta property="article:tag" content="comments">
+<meta name="twitter:card" content="summary">
+  
+  <link rel="icon" href="/images/logo_sail.png">
+  
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans|Montserrat:700" rel="stylesheet" type="text/css">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,300,300italic,400italic" rel="stylesheet" type="text/css">
+  <link href="//cdn.bootcss.com/font-awesome/4.6.3/css/font-awesome.min.css" rel="stylesheet">
+  <style type="text/css">
+    @font-face{font-family:futura-pt;src:url(https://use.typekit.net/af/9749f0/00000000000000000001008f/27/l?subset_id=2&fvd=n5) format("woff2");font-weight:500;font-style:normal;}
+    @font-face{font-family:futura-pt;src:url(https://use.typekit.net/af/90cf9f/000000000000000000010091/27/l?subset_id=2&fvd=n7) format("woff2");font-weight:500;font-style:normal;}
+    @font-face{font-family:futura-pt;src:url(https://use.typekit.net/af/8a5494/000000000000000000013365/27/l?subset_id=2&fvd=n4) format("woff2");font-weight:lighter;font-style:normal;}
+    @font-face{font-family:futura-pt;src:url(https://use.typekit.net/af/d337d8/000000000000000000010095/27/l?subset_id=2&fvd=i4) format("woff2");font-weight:400;font-style:italic;}</style>
+    
+  <link rel="stylesheet" id="athemes-headings-fonts-css" href="//fonts.googleapis.com/css?family=Yanone+Kaffeesatz%3A200%2C300%2C400%2C700&amp;ver=4.6.1" type="text/css" media="all">
+
+  <link rel="stylesheet" id="athemes-headings-fonts-css" href="//fonts.googleapis.com/css?family=Oswald%3A300%2C400%2C700&amp;ver=4.6.1" type="text/css" media="all">
+  
+<link rel="stylesheet" href="/css/style.css">
+
+
+  
+<script src="/js/jquery-3.1.1.min.js"></script>
+
+
+  <!-- Bootstrap core CSS -->
+  <link rel="stylesheet" href="/css/bootstrap.css" >
+  <link rel="stylesheet" href="/css/fashion.css" >
+  <link rel="stylesheet" href="/css/glyphs.css" >
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+
+<style>
+  #theme-toggle-btn {
+    position: fixed !important;
+    top: 20px !important;
+    right: 20px !important;
+    z-index: 99999 !important;
+    width: 30px !important;
+    height: 30px !important;
+    border-radius: 50% !important;
+    border: none !important;
+    background: #1a1a1a !important;
+    color: #fff !important;
+    font-size: 18px !important;
+    cursor: pointer !important;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.3) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.25s ease !important;
+  }
+
+  #theme-toggle-btn:hover {
+    transform: scale(1.1) !important;
+  }
+
+  /* ==================== 暗色模式（黑白高对比） ==================== */
+  .dark-mode {
+    background-color: #111 !important;
+    color: #e8e8e8 !important;
+  }
+
+  .dark-mode body,
+  .dark-mode #container,
+  .dark-mode #wrap,
+  .dark-mode #content,
+  .dark-mode #main,
+  .dark-mode .outer {
+    background-color: #111 !important;
+    color: #e8e8e8 !important;
+  }
+
+  /* 标题 */
+  .dark-mode h1,
+  .dark-mode h2,
+  .dark-mode h3,
+  .dark-mode h4,
+  .dark-mode h5,
+  .dark-mode h6 {
+    color: #ffffff !important;
+  }
+
+  /* 链接改成浅灰白，去掉青色 */
+  .dark-mode a {
+    color: #cccccc !important;
+  }
+  .dark-mode a:hover {
+    color: #ffffff !important;
+  }
+
+  /* 正文 */
+  .dark-mode .article-entry,
+  .dark-mode .article-entry p,
+  .dark-mode .post-content,
+  .dark-mode .post-body,
+  .dark-mode .post-meta {
+    color: #d0d0d0 !important;
+  }
+
+  /* 侧边栏 */
+  .dark-mode .sidebar,
+  .dark-mode .widget,
+  .dark-mode .widget-title {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border-color: #333 !important;
+  }
+
+  .dark-mode .widget a {
+    color: #cccccc !important;
+  }
+  .dark-mode .widget a:hover {
+    color: #ffffff !important;
+  }
+
+  /* 搜索框 */
+  .dark-mode input,
+  .dark-mode .search-field,
+  .dark-mode .ins-search-input {
+    background-color: #222 !important;
+    color: #eee !important;
+    border-color: #444 !important;
+  }
+
+  .dark-mode .ins-search-container,
+  .dark-mode .ins-section-container {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+  }
+
+  /* 代码块 */
+  .dark-mode pre,
+  .dark-mode code,
+  .dark-mode .highlight {
+    background-color: #1c1c1c !important;
+    color: #e0e0e0;
+  }
+
+  span.attr {
+    color: orange;
+  }
+
+  .dark-mode span.attr {
+    color: orange;
+  }
+
+  .dark-mode span.name {
+    color: blue;
+  }
+  
+  /* 代码块滚动条 */
+  figure.highlight::-webkit-scrollbar-thumb{
+    background-color: rgba(150,150,150,0.7);
+  }
+
+   /* 暗夜模式代码块边框颜色 */
+  .dark-mode .article-entry pre, 
+  .dark-mode .article-entry .highlight{
+    border-color: black;
+  }
+
+  /* 引用 */
+  .dark-mode blockquote {
+    background-color: #1a1a1a !important;
+    border-left-color: #666 !important;
+    color: #ccc !important;
+  }
+
+  /* 页脚、分页、标签等 */
+  .dark-mode #footer,
+  .dark-mode .footer,
+  .dark-mode .pagination,
+  .dark-mode .page-number,
+  .dark-mode .category,
+  .dark-mode .tag,
+  .dark-mode .archive-list {
+    background-color: transparent !important;
+    color: #aaa !important;
+    border-color: #333 !important;
+  }
+
+  .dark-mode .pagination a,
+  .dark-mode .page-number {
+    color: #ccc !important;
+  }
+
+  .dark-mode .pagination a:hover,
+  .dark-mode .page-number.current {
+    color: #fff !important;
+    background-color: #333 !important;
+  }
+
+  /* 表格 */
+  .dark-mode table,
+  .dark-mode th,
+  .dark-mode td {
+    border-color: #333 !important;
+    color: #e0e0e0 !important;
+  }
+  .dark-mode th {
+    background-color: #222 !important;
+  }
+
+   /* 文章导航 article-nav */
+  .dark-mode .article-nav-caption{
+    color: #CCCCCC;
+  }
+
+  /* 分页导航 #page-nav */
+  .dark-mode #page-nav {
+    background-color: #1a1a1a !important;
+    border-color: #333 !important;
+    color: #ccc !important;
+  }
+
+  .dark-mode #page-nav a {
+    color: #ccc !important;
+  }
+
+  .dark-mode #page-nav a:hover {
+    background-color: #333 !important;
+    color: #fff !important;
+  }
+
+  .dark-mode #page-nav .prev,
+  .dark-mode #page-nav .next {
+    background-color: #2a2a2a !important;
+    color: #eee !important;
+  }
+
+  .dark-mode #page-nav .current {
+    background-color: #333 !important;
+    color: #fff !important;
+    font-weight: bold;
+  }
+
+  .dark-mode #page-nav .page-number {
+    color: #ccc !important;
+  }
+</style>
+
+
+  <body data-spy="scroll" data-target="#toc" data-offset="50">
+
+
+  
+
+<script>
+	//-------------------------------------------------------------------------------------
+	function switchLang(){
+	  const path = window.location.pathname;
+	  if ( path.startsWith('/en/') || path === '/en' ){
+	    //switch ENGLISH to zh-CN
+	    const newPath = path.replace(/^\/en/, '' ) || '/';
+	    window.location.href = newPath;
+	  }else{
+	    //switch zh-CN to en
+	    window.location.href = '/en' + (path === '/' ? '/' : path);
+	  }
+	}
+	//---------------------------------------------------------------------------------------
+</script>
+
+<header id="allheader" class="site-header" role="banner" 
+   >
+  <div class="clearfix container">
+      <div class="site-branding">
+
+          <h1 class="site-title">
+            
+              <a href="/" title="urzou" rel="home"> urzou </a>
+            
+          </h1>
+          
+          
+            
+          <nav id="main-navigation" class="main-navigation" role="navigation">
+            <a class="nav-open">Menu</a>
+            <a class="nav-close">Close</a>
+
+            <div class="clearfix sf-menu">
+              <ul id="main-nav" class="menu sf-js-enabled sf-arrows"  style="touch-action: pan-y;">
+                    
+                      <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1663" linktext="/"> <a class="" href="/">首页</a> </li>
+                    
+                      <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1663" linktext="archives"> <a class="" href="/archives">归档</a> </li>
+                    
+                      <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1663" linktext="categories"> <a class="" href="/categories">分类</a> </li>
+                    
+                      <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1663" linktext="about"> <a class="" href="/about">关于</a> </li>
+                    
+                      <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1663" linktext="javascript:switchLang();"> <a class="" href="javascript:switchLang();">language</a> </li>
+                    
+              </ul>
+            </div>
+          </nav>
+
+      </div>
+  </div>
+</header>
+
+
+  <div id="container">
+    <div id="wrap">
+            
+      <div id="content" class="outer">
+        
+          <section id="main" style="float:none;"><article id="post-写在大学最后的时光" style="width: 66%; float:left;" class="article article-type-post" itemscope itemprop="blogPost" >
+  <div id="articleInner" class="clearfix post-1016 post type-post status-publish format-standard has-post-thumbnail hentry category-template-2 category-uncategorized tag-codex tag-edge-case tag-featured-image tag-image tag-template">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="thumb" class="article-title" itemprop="name">
+      写在大学最后的时光
+    </h1>
+  
+
+      </header>
+    
+    <div class="article-meta">
+      
+	<a href="/2023/0208/" class="article-date">
+	  <time datetime="2023-02-08T08:49:24.000Z" itemprop="datePublished">二月 8, 2023</time>
+	</a>
+
+      
+	<span class="ico-folder"></span>
+    <a class="article-category-link" href="/categories/%E4%BA%BA%E7%94%9F/">人生</a>
+ 
+      
+	<span id="busuanzi_container_page_pv">
+	  本文访问量: <i id="busuanzi_value_page_pv"></i>
+	</span>
+
+    </div>
+    <div class="article-entry" itemprop="articleBody">
+      
+        <p>当决定考研的那一刻，我并不知道我为什么一定要考研，内心的我是这样想的：考上了研究生，将来会更有优势。想法非常的单纯，在将近一年的准备的过程中，感觉身心疲惫，简直就是在折磨自己，每天三点一线的模式，大部分时间就是坐在板凳上看书学习，只能靠着听音乐和以后所谓的“美好将来”的幻想来迷惑自己<span id="more"></span>。</p>
+<p>到了考试前终于停下了，整个人一度的摆烂，考试那几天几乎没有看书，那些天有特殊情况，学校让隔离了，本来大家都要回家隔离再回来考试的，全宿舍都被感染了新冠，考试当天就发烧头痛。已经无所谓了，就这两三天，也没什么心思看书，只希望早点回家。当坐在回去的列车上，看着窗外飞速而过的树木，我知道这一年真的太不容易。</p>
+<p>就像22年的卡塔尔世界杯，梅西带领阿根廷闯进世界杯决赛，我在拼命的刷数学题，我们每个人都在拼命地朝着目标前进，都在付出，最后阿根廷赢了，而我并不知道自己赢没赢，人生真的是一场比赛或者游戏吗？</p>
+<p>回想大学四年的时光，自己懵懵懂懂地进入大学，把以前的无知和天真带了进来，左右折腾也没有找到那些大牛口中声称的“热爱”，可能是校园太小了吧，或者是我的能力和资源有限的原因吧，我迷茫地花掉了大学的大部分时光，期间也曾起来试图摆脱平庸，和其他人一起考了大学英语四六级，但是考过了又怎样。进入大三了，我又开始陷入另一种迷茫，要不要考研？网上各种声音，说考研是人生的一个转折点；说考研是一种逃避毕业工作的途径；又说考研是为了将来更好的自己，还说是在提高自己，我不懂在提高自己的什么，血压和体重吗？还是自己的受骗率？只是为了学历就算了，说实话，我还是挺佩服那些努力考上研的同学，网上基本上都是知名大学，每当看到我们这些双非院校的能逆袭985、211的视频，我更加迷茫了，我不知道是为了什么，我只是照着别人的路线继续按部就班地走下去罢了，从来没有听听内心的真实想法。所以一年下来也非常痛苦，搬书来来回回，晚上10点多才回宿舍，总是在逃避着什么。我也不清楚，进入大学以来一个人突然地像被释放了，自由独立多了，没有什么约束，也就迷茫了。从来没有人向我介绍大学生活，也没有人告诉我们大学里应该怎么做，网上倒是有很多教程，有关生活的各个方面，都被安排的明明白白。</p>
+<p>马上就要毕业了，我依然是这样的不知所措，准备毕设加可能的研究生复试加就业，我不可能面面俱到，人生就是这样，有得有失，我准备好了面对结果了。也许我并不在乎最终结果，大概只是喜欢努力过后能有一点收获的感觉吧，可能有付出并不会有回报，就挺打击的。</p>
+<p>如果我如愿考上研究生，那就针对的起大学这几年的颓废和迷茫吗？我又陷入了一种“迷茫”，我在读研究生，每天看着各种文献，敲着代码，导师可能一个星期就联系一次，等到毕业了又不知道如何面对以后的生活，如何融入这个陌生的社会，如何在这个世界生存下去，只能说学校建了一堵厚厚的墙，把里面的我们保护的很好，看起来我只是换了一个学校继续迷茫罢了。当初大学填报志愿的时候只是怀着一丝好奇选择了计算机专业，大学之前也没有太多机会接触计算机，直到枯燥的课程扑面而来，我才算是入门计算机了，之后的话几乎停留在理论的基础上，运用的最多是和同学一起玩游戏，大学期间电脑游戏也算是入门了。</p>
+<p>可能是时间的原因，推着我们向前走，直到认清自己，开始接受现实，我只是一个“被编好程序的人”，安排来接受教育之后进入社会打工罢了，不然怎么叫程序员呢。当程序员也好呀，走到了人生的最后几步了，不用担心没有钱吃喝住了，心里踏实平静多了，也许不迷茫了，当然买房可能是个问题，不过比待业在家啃老强，好歹有个稳定收入养活一家子。以后操心事多了，就不继续遐想了，总之顺其自然吧，父母希望子女有个出息，但是我也就这样了，他们知不知道我们现在的压力呢，年轻人拼了命的努力，最后只为了在目标城市买到一块安生之地。</p>
+<p>虽然现在考试分数还没出来，但是毕设和企业春招已经开始了，是时候走出迷茫了，走一个令人舒畅的路了，疫情这几年真不容易，真是难受！</p>
+
+      
+    </div>
+    <footer class="entry-meta entry-footer">
+      
+	<span class="ico-folder"></span>
+    <a class="article-category-link" href="/categories/%E4%BA%BA%E7%94%9F/">人生</a>
+
+      
+      
+    </footer>
+    <hr class="entry-footer-hr">
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/2023/0724/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">上一篇</strong>
+      <div class="article-nav-title">
+        
+          7月感悟
+        
+      </div>
+    </a>
+  
+  
+    <a href="/2022/0224/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">下一篇</strong>
+      <div class="article-nav-title">关于28岁的字节工程师离世的感慨</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+<!-- Table of Contents -->
+
+  <aside id="sidebar">
+    <div id="toc" class="toc-article">
+    <strong class="toc-title">文章目录</strong>
+    
+      <ol class="nav">无</ol>
+    
+    </div>
+  </aside>
+</section>
+        
+      </div>
+
+    </div>
+    <!-- <nav id="mobile-nav">
+  
+    <a href="/" class="mobile-nav-link">Home</a>
+  
+    <a href="/archives" class="mobile-nav-link">Archives</a>
+  
+    <a href="/categories" class="mobile-nav-link">Categories</a>
+  
+    <a href="/about" class="mobile-nav-link">About</a>
+  
+    <a href="javascript:switchLang();" class="mobile-nav-link">Language</a>
+  
+</nav> -->
+    <footer id="footer" class="site-footer">
+  
+
+  <div class="clearfix container">
+      <div class="site-info">
+	      &copy; 2020-2026 urzou 版权所有.
+        
+            <span id="busuanzi_container_site_uv">
+              访客量:<span id="busuanzi_value_site_uv"></span> 
+              访问量:<span id="busuanzi_value_site_pv"></span>
+            </span>
+          
+      </div>
+      <div class="site-credit">
+        Theme by <a href="https://github.com/iTimeTraveler/hexo-theme-hipaper" target="_blank">hipaper</a>
+      </div>
+  </div>
+</footer>
+
+
+<!-- min height -->
+
+<script>
+    var wrapdiv = document.getElementById("wrap");
+    var contentdiv = document.getElementById("content");
+
+    wrapdiv.style.minHeight = document.body.offsetHeight - document.getElementById("allheader").offsetHeight - document.getElementById("footer").offsetHeight + "px";
+    contentdiv.style.minHeight = document.body.offsetHeight - document.getElementById("allheader").offsetHeight - document.getElementById("footer").offsetHeight + "px";
+
+
+    <!-- headerblur min height -->
+    
+    
+</script>
+    
+<div style="display: none;">
+  <script src="https://s11.cnzz.com/z_stat.php?id=1260716016&web_id=1260716016" language="JavaScript"></script>
+</div>
+
+<!-- mathjax config similar to math.stackexchange -->
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+      processEscapes: true
+    }
+  });
+</script>
+
+<script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      tex2jax: {
+        skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    });
+</script>
+
+<script type="text/x-mathjax-config">
+    MathJax.Hub.Queue(function() {
+        var all = MathJax.Hub.getAllJax(), i;
+        for(i=0; i < all.length; i += 1) {
+            all[i].SourceElement().parentNode.className += ' has-jax';
+        }
+    });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</script>
+
+
+  
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.css">
+
+  
+<script src="/fancybox/jquery.fancybox.pack.js"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+<script src="/js/bootstrap.js"></script>
+
+
+<script src="/js/main.js"></script>
+
+
+
+
+
+
+
+
+
+	<!-- <script async src="//cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.mini.js"></script>-->
+	<script defer src="https://cn.vercount.one/js"></script>
+	</script>
+
+
+
+
+
+
+  </div>
+
+  <a id="rocket" href="#top" class=""></a>
+  
+<script src="/js/totop.js"></script>
+
+</body>
+</html>
